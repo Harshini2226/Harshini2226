@@ -18,7 +18,7 @@
   <p align="center">
     <a href="https://www.linkedin.com/in/harshini-thirunahari-8373872a0/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" hspace="5"/></a>
     <a href="mailto:harshinith01@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" hspace="5"/></a>
-    <a href="https://github.com/Harshini2226"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" hspace="5"/></a>
+    <a href="https://harshini2226.github.io/Harshini_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" hspace="5"/></a>
   </p>
 
   
